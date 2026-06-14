@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Nidhishwar — Class 12 CS student building Python tools for finance and productivity." />
+  <title>Nidhishwar | Portfolio</title>
+
+  <!-- Google Fonts: JetBrains Mono (code) + Inter (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ─── SITE HEADER / NAV ─────────────────────────────── -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo / Brand -->
+      <a href="index.html" class="logo">
+        <span class="logo-bracket">[</span>
+        N9
+        <span class="logo-bracket">]</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ─── HERO SECTION ────────────────────────────────────── -->
+  <main>
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+
+        <!-- Left: Photo -->
+        <div class="hero-photo-wrap">
+          <img src="assets/images/profile-placeholder.png" alt="Profile photo of Nidhishwar" class="hero-photo"
+            width="320" height="320" />
+          <!-- Status badge -->
+          <span class="status-badge">● Open to Internships</span>
+        </div>
+
+        <!-- Right: Text Content -->
+        <div class="hero-text">
+          <p class="hero-eyebrow">Hello, World —</p>
+          <h1 class="hero-name">Nidhishwar</h1>
+          <p class="hero-role">Class 12 CS Student · Python &amp; Finance Enthusiast</p>
+          <p class="hero-bio">
+            Building Python tools for personal finance — from console portfolio
+            trackers to Flask web apps. Currently in Class 12, exploring how
+            code meets markets.
+          </p>
+          <div class="hero-cta">
+            <a href="projects.html" class="btn btn-primary">View Projects</a>
+            <a href="contact.html" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── SKILLS / STATS BAR ──────────────────────────── -->
+    <section class="stats-bar" aria-label="Key statistics">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">5</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">3</span>
+          <span class="stat-label">APIs Integrated</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2</span>
+          <span class="stat-label">Languages (Python, SQL)</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">∞</span>
+          <span class="stat-label">Curiosity</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FEATURED PROJECTS ────────────────────────────── -->
+    <section class="featured-projects" aria-label="Featured Projects">
+      <div class="container">
+        <h2 class="section-title">// Featured Projects</h2>
+        <p class="section-subtitle">A few highlights — see the full list on the <a href="projects.html">projects
+            page</a>.</p>
+
+        <div class="featured-grid">
+
+          <!-- Featured 1 -->
+          <article class="project-card reveal" id="featured-portfolio-tracker">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">yfinance</span>
+                <span class="tag">CoinGecko API</span>
+              </div>
+              <span class="card-number">01</span>
+            </header>
+            <div class="card-body">
+              <h3 class="card-title">Stock & Crypto Portfolio Tracker</h3>
+              <p class="card-description">
+                Console app to track holdings with live market prices. Add stocks &amp; crypto by symbol,
+                see invested amount and real-time profit/loss.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">Learned:</span> API auth, JSON parsing, error handling
+              </p>
+            </div>
+            <footer class="card-footer">
+              <a href="projects.html" class="btn btn-outline btn-sm">Details →</a>
+            </footer>
+          </article>
+
+          <!-- Featured 2 -->
+          <article class="project-card reveal" id="featured-flask-tracker">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">HTML/CSS</span>
+              </div>
+              <span class="card-number">03</span>
+            </header>
+            <div class="card-body">
+              <h3 class="card-title">Flask Expense Tracker</h3>
+              <p class="card-description">
+                Web version of the expense tracker — HTML form to add expenses,
+                filterable table view, monthly breakdowns. Console → web progression.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">Learned:</span> Flask routes, templates, SQLite, deployment
+              </p>
+            </div>
+            <footer class="card-footer">
+              <a href="projects.html" class="btn btn-outline btn-sm">Details →</a>
+            </footer>
+          </article>
+
+          <!-- Featured 3 -->
+          <article class="project-card reveal" id="featured-market-dashboard">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">requests</span>
+              </div>
+              <span class="card-number">04</span>
+            </header>
+            <div class="card-body">
+              <h3 class="card-title">API Market Dashboard</h3>
+              <p class="card-description">
+                Live market dashboard pulling data from multiple APIs — watchlist
+                with current prices &amp; daily change, plus weather and headlines.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">Learned:</span> REST APIs, requests library, data formatting
+              </p>
+            </div>
+            <footer class="card-footer">
+              <a href="projects.html" class="btn btn-outline btn-sm">Details →</a>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── INTERESTS SECTION ───────────────────────────── -->
+    <section class="interests" aria-label="Interests">
+      <div class="container">
+        <h2 class="section-title">// What I Work On</h2>
+        <div class="interests-grid">
+
+          <article class="interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">⌨</span>
+            <h3>Python Development</h3>
+            <p>Console apps, file I/O, modular code structure, clean architecture.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">📈</span>
+            <h3>Finance &amp; Markets</h3>
+            <p>Stock/crypto tracking, expense analysis, portfolio management tools.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">🌐</span>
+            <h3>Web Development</h3>
+            <p>Flask apps, HTML/CSS, learning to go from console → web.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="interest-icon" aria-hidden="true">⚡</span>
+            <h3>Data &amp; APIs</h3>
+            <p>Live market data, JSON parsing, real-world API integrations.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── FOOTER ──────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Nidhishwar — Built with HTML, CSS &amp; intent.</p>
+      <nav class="footer-links" aria-label="Social links">
+        <a href="https://github.com/nidhishwarkumar09" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

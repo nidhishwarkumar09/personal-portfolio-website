@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Projects by Nidhishwar — Python tools for personal finance, Flask web apps, and productivity." />
+  <title>Projects | Nidhishwar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ─── SITE HEADER / NAV ─────────────────────────────── -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-bracket">[</span>
+        N9
+        <span class="logo-bracket">]</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="hero-eyebrow">// My Work</p>
+        <h1 class="page-title">Projects</h1>
+        <p class="page-subtitle">Python tools for finance, productivity, and the web.</p>
+      </div>
+    </section>
+
+    <!-- ─── NARRATIVE BANNER ──────────────────────────── -->
+    <section class="narrative-banner">
+      <div class="container">
+        <blockquote class="narrative-quote">
+          "Developed a suite of Python applications for personal finance and productivity — including a
+          stock &amp; crypto portfolio tracker with live market data, a family expense tracker,
+          a Flask-based web expense manager, and a notes/task manager CLI tool."
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ─── PROJECT CARDS GRID ─────────────────────────── -->
+    <section class="projects-section">
+      <div class="container">
+        <div class="projects-grid">
+
+          <!-- PROJECT 01 ─────────────────────────────────── -->
+          <article class="project-card reveal" id="project-portfolio-tracker">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">yfinance</span>
+                <span class="tag">CoinGecko API</span>
+                <span class="tag">CSV</span>
+              </div>
+              <span class="card-number">01</span>
+            </header>
+
+            <div class="card-body">
+              <h2 class="card-title">Stock & Crypto Portfolio Tracker</h2>
+              <p class="card-description">
+                Console app where you add holdings (stock/crypto symbol, quantity, buy price)
+                and the program shows invested amount and live profit/loss. Portfolio data
+                is persisted in CSV/JSON files across sessions.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">What I learned:</span>
+                API authentication, JSON parsing, file I/O, error handling for network requests
+              </p>
+            </div>
+
+            <footer class="card-footer">
+              <a href="https://github.com/nidhishwarkumar09/stock-crypto-portfolio-tracker" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                View Repo →
+              </a>
+            </footer>
+          </article>
+
+          <!-- PROJECT 02 ─────────────────────────────────── -->
+          <article class="project-card reveal" id="project-expense-tracker">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">JSON</span>
+                <span class="tag">CLI</span>
+              </div>
+              <span class="card-number">02</span>
+            </header>
+
+            <div class="card-body">
+              <h2 class="card-title">Family Expense Tracker</h2>
+              <p class="card-description">
+                Console expense manager — add expenses by amount, category, and date.
+                Generates category-wise summaries and monthly totals. Transaction data
+                persisted in JSON for cross-session use.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">What I learned:</span>
+                Data structures (lists, dicts), functions, file persistence, reporting logic
+              </p>
+            </div>
+
+            <footer class="card-footer">
+              <a href="https://github.com/nidhishwarkumar09/family-expense-tracker" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                View Repo →
+              </a>
+            </footer>
+          </article>
+
+          <!-- PROJECT 03 ─────────────────────────────────── -->
+          <article class="project-card reveal" id="project-flask-tracker">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">SQLite</span>
+              </div>
+              <span class="card-number">03</span>
+            </header>
+
+            <div class="card-body">
+              <h2 class="card-title">Flask Expense Tracker</h2>
+              <span class="card-badge">Console → Web</span>
+              <p class="card-description">
+                Takes the console expense tracker and turns it into a Flask web app:
+                HTML form to add expenses, sortable/filterable table, monthly breakdowns,
+                and SQLite database. Demonstrates the progression from CLI to web.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">What I learned:</span>
+                Flask routes &amp; templates, HTML forms, SQLite queries, basic deployment
+              </p>
+            </div>
+
+            <footer class="card-footer">
+              <a href="https://github.com/nidhishwarkumar09/flask-expense-tracker" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                View Repo →
+              </a>
+            </footer>
+          </article>
+
+          <!-- PROJECT 04 ─────────────────────────────────── -->
+          <article class="project-card reveal" id="project-market-dashboard">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">requests</span>
+                <span class="tag">JSON</span>
+              </div>
+              <span class="card-number">04</span>
+            </header>
+
+            <div class="card-body">
+              <h2 class="card-title">API Market Dashboard</h2>
+              <p class="card-description">
+                Dashboard that fetches live data from multiple APIs and presents a clean
+                summary — stock/crypto watchlist (symbol + current price + daily change),
+                weather, and news headlines. All from real-world public APIs.
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">What I learned:</span>
+                REST API consumption, requests library, reading API docs, data formatting
+              </p>
+            </div>
+
+            <footer class="card-footer">
+              <a href="https://github.com/nidhishwarkumar09/market-api-dashboard" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                View Repo →
+              </a>
+            </footer>
+          </article>
+
+          <!-- PROJECT 05 ─────────────────────────────────── -->
+          <article class="project-card reveal" id="project-notes-manager">
+            <header class="card-header">
+              <div class="card-tags">
+                <span class="tag">Python</span>
+                <span class="tag">JSON</span>
+                <span class="tag">CLI</span>
+                <span class="tag">Modular Code</span>
+              </div>
+              <span class="card-number">05</span>
+            </header>
+
+            <div class="card-body">
+              <h2 class="card-title">Notes & Study Planner</h2>
+              <p class="card-description">
+                Non-finance project to show versatility — add notes or tasks (title,
+                description, due date), list them, search by keyword, mark as completed.
+                Clean modular architecture with separate files (main.py, storage.py).
+              </p>
+              <p class="card-learned">
+                <span class="learned-label">What I learned:</span>
+                Code organization, modular design, searching/filtering, clean architecture
+              </p>
+            </div>
+
+            <footer class="card-footer">
+              <a href="https://github.com/nidhishwarkumar09/notes-manager" target="_blank" rel="noopener noreferrer"
+                class="btn btn-outline btn-sm">
+                View Repo →
+              </a>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── FOOTER ──────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Nidhishwar — Built with HTML, CSS &amp; intent.</p>
+      <nav class="footer-links" aria-label="Social links">
+        <a href="https://github.com/nidhishwarkumar09" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

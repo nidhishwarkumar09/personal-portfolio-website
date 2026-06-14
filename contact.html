@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Nidhishwar — open to mentorship, internships, and collaboration." />
+  <title>Contact | Nidhishwar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ─── SITE HEADER / NAV ─────────────────────────────── -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-bracket">[</span>
+        N9
+        <span class="logo-bracket">]</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="hero-eyebrow">// Get In Touch</p>
+        <h1 class="page-title">Contact</h1>
+        <p class="page-subtitle">Open to mentorship, internships, and collaboration.</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-grid">
+
+        <!-- Left: Contact Info Panel -->
+        <aside class="contact-info">
+          <h2>// Direct Channels</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:nidhishwarkumar@gmail.com">nidhishwarkumar@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">GITHUB</span>
+              <a href="https://github.com/nidhishwarkumar09" target="_blank" rel="noopener">
+                github.com/nidhishwarkumar09
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Right: Formspree Form -->
+        <div class="contact-form-wrap">
+          <!--
+            FORMSPREE SETUP:
+            1. Create free account at formspree.io
+            2. New Form → copy your form ID
+            3. Replace YOUR_FORM_ID below
+          -->
+          <form id="contactForm" action="https://formspree.io/f/mdavygak" method="POST" novalidate>
+            <div class="form-group">
+              <label for="name">Name <span class="required">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="jane@company.com" required
+                autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject"
+                placeholder="Mentorship, internship, collaboration, etc." />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="6"
+                placeholder="Tell me about your project or opportunity…" required></textarea>
+            </div>
+
+            <!-- Honeypot field: hidden from real users, traps bots -->
+            <input type="text" name="_gotcha" style="display:none" />
+
+            <!-- Redirect after submission (optional) -->
+            <input type="hidden" name="_next"
+              value="https://nidhishwarkumar09.github.io/personal-portfolio-website/contact.html?sent=true" />
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              Send Message →
+            </button>
+
+            <!-- JS-injected success/error messages land here -->
+            <div id="formStatus" class="form-status" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ─── FOOTER ──────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Nidhishwar — Built with HTML, CSS &amp; intent.</p>
+      <nav class="footer-links" aria-label="Social links">
+        <a href="https://github.com/nidhishwarkumar09" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
